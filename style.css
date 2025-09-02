@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+header {
+  background: #000;
+  padding: 10px;
+  text-align: center;
+}
+#chat {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+#messages {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.message {
+  padding: 8px 12px;
+  border-radius: 10px;
+  max-width: 70%;
+}
+.user {
+  align-self: flex-end;
+  background: #0057ff;
+}
+.bot {
+  align-self: flex-start;
+  background: #333;
+}
+footer {
+  display: flex;
+  gap: 5px;
+  padding: 10px;
+  background: #000;
+}
+#input {
+  flex: 1;
+  padding: 8px;
+}
+#agenda {
+  background: #222;
+  padding: 10px;
+}
